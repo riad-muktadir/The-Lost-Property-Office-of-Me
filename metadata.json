@@ -1,0 +1,10 @@
+{
+  "name": "The Lost Property Office of Me",
+  "description": "A cosy 2D picture-book daily browser game where a night clerk files lost parts of themselves across 28 nights.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

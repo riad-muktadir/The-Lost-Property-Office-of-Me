@@ -1,0 +1,319 @@
+The Lost Property Office of Me: Full Project Report
+Some things you lost. Some you put down. Which do you want back?
+An authenticity game for the HSRW Interdisciplinary Project, Winter Semester 2026/27 (Prof. Iurgel, "The Authenticity Game").
+1. Project Summary
+The Lost Property Office of Me is a short daily browser game. The player works night shifts at a strange office that stores the things people stopped being: a football boot, a half-finished song, a style they dropped. Each night one parcel with the player's own name arrives. They answer one playful question, turn the answer into an object on their shelf, and decide its fate: keep it lost, visit it, or take it home as a tiny real-life mission.
+The game runs for four weeks, one parcel per day (28 nights), so players come back instead of finishing in one sitting. It is built as a simple 2D illustrated game, with no 3D and no animation, so one person can build it.
+2. How We Got Here (Decisions So Far)
+1.  First idea, "Unsent": a chat game where you type, delete and retype messages, then see your unsent drafts next to what you sent. Research showed the typing-and-deleting mechanic already exists in Emily is Away (2015), where the text is scripted. Our twist was that the deleted words are the player's own. It was not chosen.
+2.  Second idea, "Switch!": a party game for 4-6 friends where players secretly answer, discuss, then vote openly and guess who switched. Fun and social, but it uses typical topics (group pressure). It was not chosen.
+3.  Third idea, "The Lost Property Office of Me": chosen because it avoids the typical social-pressure topic, is cosy and funny, and asks which parts of you were your choice to drop and which faded because of other people's expectations.
+4.  Length decision: not 20 tasks in one sitting, because players finish and never return. Instead one parcel per day for at least four weeks.
+5.  Humour decision: add the Complaints Counter, where the lost objects argue with you in comic text.
+6.  Scope decision: 2D illustrated still scenes, text-driven comedy, no 3D, because Riad is building alone.
+7.  Real-life feel decision: real object photos, real calendar days, real missions, real voice notes, and gentle reminders.
+3. Research Grounding
+From the reference list in the course slides
+• Karen (Blast Theory, 2015): a life coach who contacts you daily, asks questions drawn from psychological profiling questionnaires, and ends with a personalised report showing how you behaved. We borrow the daily rhythm, the character who contacts you, and the end report. We do not borrow the deliberately intrusive, boundary-crossing feel. Our office must feel safe.
+• Before Your Eyes (2021): one memorable control (blinking) carries the whole game. Our equivalent is the single ritual of opening a parcel.
+• Kind Words (2019): anonymous support between players. Our version is the optional anonymous note left on an object.
+• 36 Questions (Aron et al., 1997): a simple question format spreads widely. Our parcels are one question at a time.
+• SuperBetter (McGonigal, 2015): turns psychology into a life game with small real-world quests. Our tiny missions are the same idea.
+• SPARX (Merry et al., 2012): a game-based therapy tested in a clinical trial with 187 adolescents; it used seven modules over four to seven weeks. We borrow only the idea of putting psychology inside a story. Because our project does not do therapy, we make no claims about improving mental health.
+• Hellblade, Zombies Run!, Pokemon GO, Uncle Roy All Around You: format inspiration for taking a game into real life.
+From outside the list
+• Adventures With Anxiety (Nicky Case, 2019): a short browser story rated 4.9 from nearly 7,000 ratings on itch.io. A model for tone and size.
+• Emily is Away (Kyle Seeley, 2015): shows how small interface details can carry emotion.
+Psychological grounding (Wood et al., 2008; Kernis & Goldman, 2006)
+The Authenticity Scale has three parts, and each maps onto the game:
+• Accepting external influence: doing or dropping things because of what others expect. Maps to the question "How did it end up in my office?" (someone talked me out of it).
+• Self-alienation: not feeling in touch with your true self. Maps to the lost objects themselves.
+• Authentic living: acting in line with your values. Maps to the choice to keep, visit, take home, or release.
+Experience sampling (a daily short check-in) is the method behind one parcel per day. State authenticity (Lenton et al., 2013) supports asking how "real" a moment felt.
+4. Game Design
+4.1 Characters
+• The player: the new night clerk. Never shown in detail, so anyone can be them.
+• Mr. Crumb: a sleepy pigeon boss in a tiny name badge. Strict about paperwork, secretly kind. Three expressions: sleepy, surprised, proud.
+• Inspector Pidge: a strict visiting pigeon on Sundays. Mr. Crumb panics and hides things.
+• The talking objects: each lost object has its own personality (the Boot is grumpy, the Radio is shy, the Costume is dramatic, the Map is anxious, the Box is mysterious).
+• Counter visitors: strange customers who come with their own lost property, such as a retired superhero or a ghost who lost their hobby.
+4.2 The Nightly Loop (4-5 minutes)
+1.  Receive: a parcel slides down the chute with a funny label.
+2.  Open: Mr. Crumb asks one question. The player types a short answer.
+3.  Create: the answer becomes an object. The player picks an icon or draws one, names it, and may add a real photo or a 5-second voice note.
+4.  Trace: Mr. Crumb asks "How did it get here?" Options: I put it down, someone talked me out of it, life got busy, not sure.
+5.  Decide: keep it here, visit it, or take it home.
+    ◦ Visit: a short, warm memory scene in text and one still image.
+    ◦ Take it home: one tiny, optional real-life mission.
+    ◦ Release: say goodbye. This is a good ending, not a failure.
+6.  Close: Mr. Crumb stamps the file and says that is enough for tonight.
+No scores. No timers. Every question can be skipped.
+4.3 The Complaints Counter
+Once the shelf has objects, they start to speak. A complaint scene is 1-2 minutes, comic and short. The object complains, the player picks a reply, and Mr. Crumb stamps a funny form. Reply types: apologise, negotiate, ask it to wait, or say "I've changed, and that's okay." Each reply gets a different funny reaction. The comedy is in the writing, and every complaint secretly asks: do I still want this, or did I only drop it because of someone else?
+Safety rule: the humour is warm and aimed at the situation, never at the player's answers.
+4.4 Weekly Rhythm
+• Monday to Saturday: a new parcel each day.
+• Sunday, Inspection Day: Inspector Pidge checks the shelf, Mr. Crumb panics, and the player decides what to show or hide. Players can also revisit an old object and see whether their answer has changed.
+• Surprise parcels: now and then a random funny parcel arrives, such as "One Unsent Text Message" or "A Dream You Had at Age Ten."
+• Mission follow-ups: a few days after taking something home, the game asks one line: "Did you do it? Badly is fine." No penalty if not.
+4.5 The Growing Office
+Every decision changes the building. Reclaimed things light up a window. Released things become paper lanterns. Visited things get a small plaque. By week four the office is a picture of the player.
+4.6 The Monthly Authenticity Report
+At the end of week four Mr. Crumb hands over a silly corporate review with categories such as Items reclaimed, Items released with dignity, Excuses filed, and Complaints resolved. It looks official, is shareable if the player wants, and stays private by default. It is not a score and not a diagnosis.
+4.7 Optional Social Module: Postcards
+Players may leave an anonymous short note on an object ("I lost this too") that a future player may receive. Fully optional, moderated, and off by default. Undecided for the first version.
+5. The Full Story, Night by Night (28 Nights)
+Each night shows the parcel, Mr. Crumb's question, a real-life example of how a player might answer, what happens next, and the optional real-life mission. The example player is called Sam only to make the scenes concrete; every real player writes their own answers.
+Opening Night: Welcome to the Office
+The game opens on a dim, cosy office at night. A green desk lamp glows, shelves are full of dusty objects, and a sleepy pigeon in a tiny name badge sits on the desk. This is Mr. Crumb.
+"Ah, the new night clerk. Your job is simple: things arrive, you file them. Try not to feel anything about it."
+He explains three rules: (1) every question can be skipped, (2) nothing here is graded, (3) answers stay on your device. A parcel slides down the chute. It has no label except the player's name.
+"That's odd. Nobody sends us parcels for the staff."
+Week 1: The Things You Put Down
+Tone: gentle and curious. The player learns the loop.
+Night 1: The Muddy Boot
+• Question: What did you enjoy before you cared whether you were good at it?
+• Example answer: "Playing football in the street with my cousins." Sam names the object "Street Football" and adds a photo of an old ball.
+• Trace: "Someone talked me out of it" (a coach said Sam was too slow).
+• Decide: Take it home.
+• Mission: Kick a ball around for five minutes, badly, on purpose.
+• Mr. Crumb: "File under: Joy, unsupervised."
+Night 2: The Crayon Tin
+• Question: What did you make as a child without asking if it was "good"?
+• Example answer: "Drawings of imaginary cities."
+• Trace: "Life got busy."
+• Decide: Visit. A short memory scene shows a table, crayons and a city with a hundred tiny doors.
+• Mission (optional): Draw one door.
+Night 3: The Quiet Radio
+• Question: What did you stop saying out loud?
+• Example answer: "That I wanted to study design, not business."
+• Trace: "Someone talked me out of it" (parents' expectations).
+• Decide: Keep it here for now.
+• Mr. Crumb: "Keeping is allowed. Shelves are patient."
+Night 4: The Concert Ticket
+• Question: What did you go to, or want to go to, just because you wanted to?
+• Example answer: "A small gig my friends thought was boring."
+• Trace: "I put it down."
+• Decide: Take it home.
+• Mission: Listen to one song by that band tonight, no skipping.
+Night 5: The Spare Key
+• Question: Where did you feel completely at home?
+• Example answer: "My grandmother's kitchen."
+• Decide: Visit. The scene smells of cardamom and rain.
+• Mr. Crumb (quietly): "Some places don't need a plaque."
+Night 6: The Tiny Trophy
+• Question: What did you win or achieve that you never told anyone about?
+• Example answer: "Finishing a long book in one weekend."
+• Trace: "Not sure."
+• Decide: Keep it here. This is a proud, funny moment: Mr. Crumb salutes with a wing.
+Night 7, Sunday: Inspection Day
+Inspector Pidge visits. Mr. Crumb panics and shoves objects behind the curtain. The player chooses which objects to show. Pidge stamps a "Preliminary Review" and leaves a note: "Come back next week. We will be watching, politely."
+First Complaints Counter scene: the Muddy Boot clears its throat: "Excuse me, I've been on this shelf for six years. I'd like a word with management." Reply options: apologise, negotiate, ask it to wait, or say "I've changed, and that's okay."
+Week 2: The Voices That Weren't Yours
+Tone: warmer and a little more serious. This week focuses on accepting external influence.
+Night 8: The Borrowed Coat
+• Question: What did you wear, say or like because everyone else did?
+• Example answer: "Pretending to love a band my class loved."
+• Trace: "Someone talked me out of it" or "Not sure."
+• Decide: Release. Mr. Crumb: "Returned to sender, with thanks."
+Night 9: The Script
+• Question: Whose expectations are you carrying that you never agreed to?
+• Example answer: "Being the one who always has a plan."
+• Decide: Keep it here. The script is funny: it has stage directions like "(smiles, although tired)."
+Night 10: The Megaphone
+• Question: When did you stay silent, although you had something to say?
+• Example answer: "In a meeting, when everyone agreed on a bad idea."
+• Decide: Take it home.
+• Mission: Say one small true opinion today, politely.
+Night 11: The Yes Stamp
+• Question: What did you say yes to, although you meant no?
+• Example answer: "A weekend plan I did not want."
+• Mr. Crumb: "Look. A stamp. It's very worn out."
+• Mission (optional): Practise one gentle no today.
+Night 12: The Photo Frame
+• Question: What do you show others that is not the whole picture?
+• Example answer: "Only my best photos online."
+• Decide: Visit. A scene shows a frame with a smiling photo and a messy room behind it.
+Night 13: The Surprise Parcel: One Unsent Text Message
+A funny surprise. The text reads: "Hey, I miss you." It is addressed to nobody. The player may complete it, keep it, or release it.
+Night 14, Sunday: Inspection Day
+Pidge returns with a clipboard, finds the Yes Stamp and asks, "Is this stamp authorised?" Mr. Crumb answers, "It is a... retired stamp." The player decides which things to hide or show and may revisit an earlier object to see whether their answer has changed.
+Complaints Counter: the Quiet Radio says, "I have so many things to say, and nobody asked." The player may finally let it speak: they type one honest sentence into the radio, and it plays it back in a comic announcer voice.
+Week 3: The Things You Changed Into
+Tone: reflective and funny. This week focuses on self-alienation and growing, and it introduces the counter visitors.
+Night 15: The Blank Map
+• Question: Where did you once want to go, or who did you want to become?
+• Example answer: "I wanted to live by the sea and build boats."
+• Trace: "Life got busy."
+• Decide: Take it home.
+• Mission: Spend ten minutes looking up one real place or course connected to it.
+Night 16: The Retired Superhero (counter visitor)
+A tired superhero in a cape arrives at the counter holding a small bag. "I lost my hobby. I used to knit. Then I became very busy saving the city." The player helps file the lost hobby and gives one piece of advice. Their advice is quietly a mirror of what they would tell themselves.
+Night 17: The Folded Costume
+• Question: What style, habit or ritual did you drop because of other people?
+• Example answer: "Wearing bright colours."
+• Decide: Take it home.
+• Mission: Wear or use one small piece of it this week.
+• Complaints Counter: the costume is dramatic: "I was MADE for the spotlight, and you left me next to a sock."
+Night 18: The Ghost Who Lost Their Hobby (counter visitor)
+A polite ghost hovers in. "I used to paint. I cannot hold a brush anymore, so I stopped." The player suggests a different way to paint, such as with light or sound. It shows that you can often keep what you loved in a new form.
+Night 19: The Old Diary
+• Question: What did you believe at fifteen that you still believe?
+• Example answer: "That kindness matters more than being right."
+• Decide: Keep it here. A soft scene: the diary glows.
+Night 20: The Surprise Parcel: A Dream You Had at Age Ten The dream is silly and specific (for example, "becoming a lighthouse keeper with a pet octopus"). The player decides what the dream was really about, such as calm, adventure or looking after something.
+Night 21, Sunday: Inspection Day
+Pidge now asks the player to compare Week 1 and Week 3 answers for one object. "Has anything changed?" The player may rewrite their answer. Pidge: "Change is not an error. It is a development."
+Week 4: What You Choose to Keep
+Tone: calm and a little emotional. This week focuses on authentic living and on closing.
+Night 22: The Voice Note
+• Question: If your lost things could speak in your own voice, what would one say?
+• Action: Record a five-second voice note for one object. The object now plays it back from the shelf.
+Night 23: The Compass
+• Question: What three things matter most to you now?
+• Example answer: "Honesty, creativity, family."
+• Effect: The three words become engraved on a small brass compass on the desk and decide which windows of the office light up.
+Night 24: The Letter From Future You
+• Question: What would you like your future self to say thank you for?
+• Example answer: "For starting small things I was afraid of."
+• Mission (optional): Do one tiny thing toward it this week.
+Night 25: The Thing You Outgrew
+• Question: What have you outgrown and are happy to leave?
+• Example answer: "Needing everyone to like me."
+• Decide: Release only. No mission. Mr. Crumb helps tie a paper lantern and the object floats away. This is the emotional high point.
+Night 26: The Full Complaints Hearing
+All shelf objects gather in a comic "hearing." Each says one line about how they were treated. The player gives a final reply to each. Mr. Crumb bangs a tiny gavel: "Order! Order! Snacks later."
+Night 27: The Unlabelled Box
+The mysterious box has no label. Inside is whatever the player writes on a blank card. It can be a wish, a promise, a joke or nothing at all. The player seals it.
+Night 28, Final Sunday: Inspection and Closing
+Pidge delivers the final review. Mr. Crumb hands over the Monthly Authenticity Report (see section 4.6) with its funny categories. The office is now a picture of the player: lit windows for reclaimed things, lanterns for released things, plaques for visited things. Mr. Crumb stamps the file:
+"Status: Still under construction."
+He adds, "Come back whenever something else goes missing. Or turns up."
+After Night 28 the office stays open: random surprise parcels and counter visitors still arrive, and the player can revisit any object and update their answers.
+6. Real-Life Feel (How It Stops Feeling Virtual)
+1.  Real objects: the player may photograph or sketch a real object at home. It appears on the shelf. This is the strongest feature and is the first one to build.
+2.  Real time: parcels arrive on real days, and Mr. Crumb mentions the weekday ("It's Sunday. Inspection Day.").
+3.  Real missions: tiny tasks happen offline (kick a ball, wear a colour, say one opinion). The game asks one line afterwards: "How did it go? Badly is fine."
+4.  Real voice: a five-second voice note for an object, played back from the shelf.
+5.  Gentle reminders: a short message or email such as "Mr. Crumb: a parcel is waiting" that feels like a note from a quirky colleague.
+6.  Return visits: after a week, objects can be revisited, and a second answer may differ from the first.
+7. Technical Plan (One-Person Build)
+Style: 2D illustrated still scenes, like a picture book. No 3D, no character animation. Small effects only: a blinking pigeon, a swinging lamp, a parcel sliding down the chute, windows lighting up.
+Stack: React and TypeScript with Vite, running in the browser. Progress saved on the player's own device (local storage). No login, no AI needed. Scripted dialogue and rule-based reactions first; AI is only a later option.
+Assets needed (about 35 images):
+• 1 office background (day and night variants if time allows)
+• Mr. Crumb, 3 expressions (sleepy, surprised, proud)
+• Inspector Pidge, 2 expressions
+• About 12 core object illustrations, plus simple icons for player-made objects
+• 2 counter-visitor illustrations (superhero, ghost)
+• 6 to 8 memory-scene stills
+• UI: stamp, form, compass, paper lantern, parcel
+Core features to program:
+1.  Daily unlock logic: one parcel per real day, with an optional developer mode that unlocks all nights for testing and demos
+2.  Question screen with typed answer and skip button
+3.  Object creator: icon picker or simple drawing, name, optional photo upload, optional voice note
+4.  Trace choice and decide screen (keep, visit, take home, release)
+5.  Shelf view that grows with each object
+6.  Mission tracker with a one-line follow-up
+7.  Complaints Counter dialogue scenes
+8.  Sunday Inspection scene
+9.  Office growth system (windows, lanterns, plaques)
+10.  Monthly Authenticity Report page
+11.  Export or delete all my data button
+Privacy: collect as little as possible. Answers, photos and voice notes stay on the device by default. For user tests, ask players to share only what they choose, and anonymise anything collected.
+8. Project Plan (Step by Step)
+The plan assumes about 14 weeks of semester work. Adjust the weeks to the real calendar.
+Phase
+Weeks
+What to do
+Result
+1. Research and story
+1-2
+Finish the reference review, lock the 28-night story, write all questions and Mr. Crumb's lines
+Story document
+2. Paper test
+3
+Run 3-5 friends through Nights 1-3 with paper envelopes and notes
+List of confusing or uncomfortable questions
+3. Art kit
+4
+Create the office background, Mr. Crumb, Inspector Pidge, object icons and UI parts
+Asset folder
+4. Build one night
+5-6
+Program the full loop for Night 1 including object creator and shelf
+Playable Night 1
+5. Build all nights
+7-9
+Add the other nights, weekly rhythm, Complaints Counter, Inspection Day
+Full game with developer mode
+6. Real-life features
+10
+Photo upload, voice note, mission follow-ups, reminders
+Real-life version
+7. User tests
+11-12
+Test with 8-10 players, ideally over a real 1-2 weeks
+Test data
+8. Report and poster
+13-14
+Write documentation, results and reflection, and make the poster (max 10% of grade)
+Final submission
+Because the course lasts one semester, a full four-week test with real daily play may not fit for every tester. Use developer mode for demos, and ask a few volunteers to play on real days for the first one or two weeks.
+Rule for scope: do not add anything new until Night 1 is fully playable and tested. If time runs short, cut in this order: (1) social Postcards, (2) counter visitors, (3) drawing tool (keep the icon picker), (4) reminders.
+9. User Testing Plan
+Who: 8 to 10 players, mostly students, plus 3 to 5 friends for the early paper test.
+Questions after play:
+• Did the answers feel like your own?
+• Which parcel made you think the most?
+• Which part was funny?
+• Was anything uncomfortable? Did you skip anything?
+• Did you come back on another day? Why or why not?
+• Did you do any real-life mission? (Only if they want to say.)
+• Would you open another parcel?
+What to observe: return rate across days, which questions are skipped, which decisions players choose (keep, visit, take home, release), and whether second answers differ from first ones.
+Optional short questionnaire: a few state-authenticity items (for example, "during the game I felt like my real self") plus open feedback. The Wood et al. (2008) scale measures a stable trait, so we do not expect a short game to change it much. Do not claim effects on mental health.
+10. Ethics and Safety
+• This is a reflective game, not therapy. We do not diagnose, treat or heal.
+• Participation is voluntary, with informed consent, and players can stop at any time.
+• Every question can be skipped, and no answer is marked right or wrong.
+• Collect as little personal data as possible, and anonymise anything used for testing.
+• Answers, photos and voice notes stay private on the device by default.
+• No manipulation and no dark patterns. Reminders are gentle and can be turned off. There are no streak penalties and no guilt messages.
+• Humour is warm and aimed at the situation, never at the player's answers.
+• Include a short note pointing to university counselling if a question brings up something difficult, as the course brief suggests. Do not expect the game to handle serious problems.
+• Keep photo and voice features optional, and warn players not to include other people's faces, names or private information.
+11. Risks and Limitations
+Risk
+What to do
+Players finish all nights in one sitting and never return
+One parcel per real day, and the office closes for the night after each parcel
+Questions feel too personal
+Skip button, gentle wording, paper test first
+One person cannot make high-quality art and code
+2D stills, small asset list, icons for most objects
+A four-week test does not fit the semester
+Developer mode for demos, and 1-2 week real-time tests with volunteers
+Humour feels flat or mocking
+Test funny lines with friends and keep humour aimed at objects, never at the player
+Photos and voice notes raise privacy concerns
+Keep them on the device, optional, and a delete-all button
+The psychology feels shallow
+Link each question to the three Wood et al. dimensions and state clearly that this is not therapy
+12. Open Decisions
+• Whether to include the anonymous Postcards between players (default: left out of the first version).
+• Whether to let players draw objects or only choose icons (default: icons first).
+• Whether to add gentle email or message reminders (default: optional, off at first).
+• The final title, with "The Lost Property Office of Me" as the working title.
+• Whether to keep the example player name "Sam" in the final documentation or use anonymous example answers.
+13. Sources
+• Wood, A. M., Linley, P. A., Maltby, J., Baliousis, M., & Joseph, S. (2008). The authentic personality. Journal of Counseling Psychology, 55(3), 385-399.
+• Kernis, M. H., & Goldman, B. M. (2006). A multicomponent conceptualization of authenticity. Advances in Experimental Social Psychology, 38, 283-357.
+• Lenton, A. P., Bruder, M., Slabu, L., & Sedikides, C. (2013). How does being real feel? Journal of Personality, 81(3), 276-289.
+• Merry, S. N., et al. (2012). The effectiveness of SPARX. BMJ, 344, e2598.
+• McGonigal, J. (2015). SuperBetter.
+• Blast Theory (2015). Karen. Project page
+• Aron, A., et al. (1997). The experimental generation of interpersonal closeness (36 Questions). PSPB, 23(4), 363-377.
+• Seeley, K. (2015). Emily is Away. Wikipedia
+• Case, N. (2019). Adventures With Anxiety. itch.io
+• Course slides: HSRW Interdisciplinary Project, The Authenticity Game (Iurgel and Spineanu), Winter Semester 2026/27.
